@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "title": "Weirdest Trains Ever Made",
+    "slug": "weirdest-trains",
+    "voice": "deep-narrator"
+  },
+  "theme": {
+    "background": "#ffffff",
+    "barColor": "#3b0a0a",
+    "font": "'Comic Sans MS', 'Comic Neue', 'Chalkboard SE', cursive",
+    "titleColor": "#111111",
+    "defaultCaptionStyle": "bold-black"
+  },
+  "items": [
+    {
+      "name": "The Meat Grinder",
+      "icon": "assets/icons/meatgrinder.png",
+      "beats": [
+        {
+          "media": ["assets/media/snowplow.jpg"],
+          "caption": "FIRST",
+          "captionStyle": "yellow-outline",
+          "narration": "First up is a machine they call the meat grinder, and one look at the front tells you exactly why."
+        },
+        {
+          "media": ["assets/media/snowplow_clip.mp4"],
+          "caption": "",
+          "narration": "That spinning rotary blade chews through snow drifts taller than the train itself."
+        }
+      ]
+    },
+    {
+      "name": "Jet Train",
+      "icon": "assets/icons/jettrain.png",
+      "beats": [
+        {
+          "media": ["assets/media/jettrain.jpg"],
+          "caption": "OVER 180 MILES PER HOUR!",
+          "captionStyle": "bold-black",
+          "narration": "Back in the sixties, engineers strapped a jet engine to the roof of a railcar and hit over a hundred and eighty miles per hour."
+        }
+      ]
+    },
+    {
+      "name": "Train Zeppelin",
+      "icon": "assets/icons/zeppelin.png",
+      "beats": [
+        {
+          "media": ["assets/media/airplane.jpg", "assets/media/zeppelin.jpg"],
+          "caption": "",
+          "narration": "Then there's the train zeppelin, a railcar pushed by a giant propeller, somewhere between an airplane and an airship."
+        }
+      ]
+    }
+  ]
+}
